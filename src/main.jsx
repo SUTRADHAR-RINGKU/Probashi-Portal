@@ -7,7 +7,7 @@ import "./index.css";
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <div className="text-7xl font-bold text-red-500">Hello World</div>,
+    element: <div className="text-6xl font-bold text-red-500">Hello World</div>,
   },
 ]);
 
